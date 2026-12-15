@@ -22,7 +22,7 @@ Construo APIs com **Java e Spring Boot**: persistência com PostgreSQL e Flyway,
 
 - **[Medflow](https://github.com/vineog23-boop/medflow) · Backend Java.** API clínica que acompanha o exame do pedido ao laudo. Usei Transactional Outbox para registrar a ordem e seu evento juntos; a suíte tem **140 testes**, incluindo integração com PostgreSQL e Kafka.
 - **[Vistoria](https://github.com/IA-Vistoria/vistoria-mvp) · 2º lugar no Tech4Change FIAP.** Em equipe, trabalhei na integração com Gemini e no relatório em PDF para ajudar compradores a vistoriar um imóvel. [Ver app](https://vistoria-app.com/)
-- **[Casa Pet](https://lnkd.in/dUcibuAk) · Loja em produção para um cliente real.** Fiz do levantamento de requisitos ao deploy: o cliente faz o pedido pelo site e a loja gerencia produtos e pedidos no painel. [Ler o case](https://pt.linkedin.com/posts/vinicius-oliveira-dev-_case-cliente-s%C3%A3o-carlos-activity-7535826854981562369-OOlJ)
+- **[Casa Pet](https://casapet-loja.web.app/) · Loja em produção para um cliente real.** Fiz do levantamento de requisitos ao deploy: o cliente faz o pedido pelo site e a loja gerencia produtos e pedidos no painel. [Ler o case](https://pt.linkedin.com/posts/vinicius-oliveira-dev-_case-cliente-s%C3%A3o-carlos-activity-7535826854981562369-OOlJ)
 
 <details>
 <summary><strong>Mais projetos</strong></summary>
