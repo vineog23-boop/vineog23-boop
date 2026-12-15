@@ -20,37 +20,15 @@ Construo APIs com **Java e Spring Boot**: persistência com PostgreSQL e Flyway,
 
 ## Projetos em destaque
 
-### 🩺 [Medflow](https://github.com/vineog23-boop/medflow) · projeto pessoal
-
-API clínica de pacientes, exames, ordens e laudos. O ponto central é evitar a escrita dupla entre banco e broker: a ordem e o evento são gravados na mesma transação (**Transactional Outbox**), um publicador envia ao Kafka e cada consumidor deduplica por `(event_id, consumer_group)`. Falha repetida vai para **Dead Letter Topic** com backoff.
-
-**140 testes** (domínio, Mockito, MockMvc, Testcontainers com PostgreSQL e Kafka reais), erros em RFC 9457, Flyway com `ddl-auto=validate` e CI no GitHub Actions. Próximos passos: Spring Security e OpenAPI.
-
-`Java 21` `Spring Boot 4` `PostgreSQL` `Kafka` `Flyway` `Testcontainers` `GitHub Actions`
-
-### 🏗️ [Vistoria](https://vistoria-app.com) · projeto em equipe · 2º lugar no Tech4Change FIAP 2026
-
-App web que guia o comprador na vistoria da entrega das chaves: captura de fotos por ambiente, análise por IA e relatório em PDF. Atuei no back-end e no front-end: integração com o Gemini, com validação das respostas e tratamento de falhas; autenticação e autorização com JWT; e o PDF com fotos marcadas na área de cada achado. **36 pull requests meus integrados** no repositório do time.
-
-O app está no ar; o repositório é privado, da organização do grupo. [Acessar a aplicação →](https://vistoria-app.com)
-
-`Java 21` `Spring Boot 3.2` `Spring Security` `JWT` `Gemini` `Next.js` `TypeScript`
-
-### 🍽️ [GastroHub](https://github.com/GabouKing/gastrohub) · Tech Challenge FIAP · equipe de 5
-
-CRUD de itens de cardápio em Clean Architecture, **38 testes** e gate de cobertura de **80% no JaCoCo**; o [PR #5](https://github.com/GabouKing/gastrohub/pull/5) registra 93,38% de cobertura de linhas. Na fase 1, entreguei a [documentação Swagger, testes e README](https://github.com/Joaomacosdev/gastrohub/pull/15).
-
-`Java` `Spring Boot` `Clean Architecture` `JUnit` `Mockito` `JaCoCo`
-
-### ☁️ [Tech Challenge Cloud](https://github.com/RafaelSoaresA/Tech-Challenge-4---Cloud) · FIAP · equipe
-
-Aplicação serverless com Lambdas em Java e Quarkus. Participei das histórias de [segurança, monitoramento e qualidade](https://github.com/RafaelSoaresA/Tech-Challenge-4---Cloud/pull/8), com infraestrutura em AWS SAM e deploy por GitHub Actions.
-
-`Java 21` `Quarkus` `AWS Lambda` `AWS SAM` `DynamoDB`
+- **[Medflow](https://github.com/vineog23-boop/medflow) · Backend Java.** API clínica que acompanha o exame do pedido ao laudo. Usei Transactional Outbox para registrar a ordem e seu evento juntos; a suíte tem **140 testes**, incluindo integração com PostgreSQL e Kafka.
+- **[Vistoria](https://github.com/IA-Vistoria/vistoria-mvp) · 2º lugar no Tech4Change FIAP.** Em equipe, trabalhei na integração com Gemini e no relatório em PDF para ajudar compradores a vistoriar um imóvel. [Ver app](https://vistoria-app.com/)
+- **[Casa Pet](https://lnkd.in/dUcibuAk) · Loja em produção para um cliente real.** Fiz do levantamento de requisitos ao deploy: o cliente faz o pedido pelo site e a loja gerencia produtos e pedidos no painel. [Ler o case](https://pt.linkedin.com/posts/vinicius-oliveira-dev-_case-cliente-s%C3%A3o-carlos-activity-7535826854981562369-OOlJ)
 
 <details>
 <summary><strong>Mais projetos</strong></summary>
 
+- [GastroHub](https://github.com/vineog23-boop/gastrohub): na Fase 1, contribuí com [Swagger e testes](https://github.com/Joaomacosdev/gastrohub/pull/15); na Fase 2, trabalhei no cardápio e nos testes ([PR público](https://github.com/GabouKing/gastrohub/pull/5)).
+- [Tech Challenge Cloud](https://github.com/RafaelSoaresA/Tech-Challenge-4---Cloud): aplicação serverless com Java e Quarkus. Contribuí com [segurança, monitoramento e qualidade](https://github.com/RafaelSoaresA/Tech-Challenge-4---Cloud/pull/8).
 - [Lanchonete API](https://github.com/vineog23-boop/lanchonete-api): API REST em camadas para clientes, produtos, pedidos e entregadores, com DTOs, Bean Validation e Swagger.
 - [TechNews](https://github.com/vineog23-boop/technews): clone do TabNews no curso.dev, com Next.js, PostgreSQL, testes Jest e deploy na Vercel.
 - [Java Studies Portfolio](https://github.com/vineog23-boop/java-studies-portfolio): lógica, orientação a objetos e pequenos projetos em Java.
