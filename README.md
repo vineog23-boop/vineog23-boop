@@ -29,11 +29,11 @@ Curso **Engenharia de Software na FIAP** e a pós-graduação em **Arquitetura e
 
 API de pacientes, catálogo de exames, ordens de exame, laudo clínico e notificações. O problema central não é o CRUD: publicar evento no broker dentro da requisição HTTP cria escrita dupla. A ordem e o evento são gravados na mesma transação PostgreSQL (**Transactional Outbox**), um publicador agendado envia, e cada consumidor deduplica por `(event_id, consumer_group)`. Falha repetida vai para **Dead Letter Topic** com backoff exponencial.
 
-A suíte tem **140 testes**: domínio puro, serviço com Mockito, web com MockMvc, persistência contra PostgreSQL real e um teste ponta a ponta do ciclo completo com Kafka real, incluindo reentrega de eventos (Testcontainers). Erros padronizados em RFC 9457 e schema versionado com Flyway em `ddl-auto=validate`.
+A suíte tem **140 testes**: domínio puro, serviço com Mockito, web com MockMvc, persistência contra PostgreSQL real e um teste ponta a ponta do ciclo completo com Kafka real, incluindo reentrega de eventos (Testcontainers). Erros padronizados em RFC 9457, schema versionado com Flyway em `ddl-auto=validate` e build com testes a cada push no GitHub Actions.
 
 🚧 Próximos passos no projeto: Spring Security, documentação OpenAPI e notificações externas.
 
-**Java 21 · Spring Boot 4 · PostgreSQL · Kafka (KRaft) · Flyway · Outbox transacional · RFC 9457 · Testcontainers**
+**Java 21 · Spring Boot 4 · PostgreSQL · Kafka (KRaft) · Flyway · Outbox transacional · RFC 9457 · Testcontainers · GitHub Actions**
 
 ### 🏗️ [Vistoria](https://vistoria-app.com)
 
@@ -69,8 +69,7 @@ Participei das histórias de [segurança, monitoramento e qualidade](https://git
 | [F.O.G.O.](https://github.com/vineog23-boop/dsin-coder-challenge-fogo) | Resposta ao DSIN Coder Challenge: inventário de equipamentos IoT e central de operações. Conduzido em fluxo spec-driven com assistência de IA, declarada no README do repositório. |
 | [Vistoria Predial](https://github.com/vineog23-boop/vistoria-predial) | Primeira versão do projeto de vistoria, que implementei sozinho: JWT por perfil, autorização por recurso, upload validado por assinatura e testes com PostgreSQL real. |
 | [TechNews](https://github.com/vineog23-boop/technews) | Clone do TabNews como projeto de estudo do curso.dev; primeiros passos com Node e JavaScript. |
-| [Gestão de Vagas API](https://github.com/vineog23-boop/gestao-vagas) | Cadastro, listagem e atualização do nome de candidatos; primeiros passos com Spring Data JPA e H2. |
-| [Locatech API](https://github.com/vineog23-boop/locatech-api) | Modelagem inicial de locação de veículos e estudos de JDBC; CRUD ainda em desenvolvimento. |
+| [Lanchonete API](https://github.com/vineog23-boop/lanchonete-api) | API REST em camadas para clientes, endereços, produtos, pedidos e entregadores, com DTOs, Bean Validation, tratamento centralizado de erros e Swagger. |
 | [Java Studies Portfolio](https://github.com/vineog23-boop/java-studies-portfolio) | Lógica, orientação a objetos e pequenos projetos em Java. |
 
 </details>
